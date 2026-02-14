@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html manifest="cache.manifest">
+<head>
+<title>PS4 9.00 FW GOLDHEN HOST ME PLAY GAMES  | Psfree + Lapse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+history.replaceState(null,null,'index.html');
+var histlength=history.length;history.go(-histlength);
+
+function DLProgress(e){
+  let Percent=Math.round(e.loaded / e.total * 100);
+  setTimeout(function(){
+    window.msgs.innerHTML="Sedang menginstal mode offline: " + Percent + "%";
+  },500);
+}
+
+function DisplayCacheProgress(){
+  setTimeout(function(){
+    window.msgs.innerHTML="Cache berhasil dipasang ✔";
+  },1500);
+  setTimeout(function(){
+    window.msgs.innerHTML="Sekarang tutup dan buka lagi browser kamu setelah menonaktifkan internet...";
+  },3500);
+}
+
+window.applicationCache.addEventListener("progress",DLProgress,false);
+window.applicationCache.oncached=function(e){DisplayCacheProgress();};
+window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
+</script>
+
+<h1>PS4 9.00 FW OLDHEN HOST ME PLAY GAMES </h1>
+<hr>
+<br>
+<h1 id="msgs">Tunggu sebentar ya...</h1>
+<h1 id="thanks">Terimakasih buat:
+  <a href="https://twitter.com/sleirsgoevy">@sleirsgoevy</a>
+  ChendoChap
+  <a href="https://twitter.com/Znullptr">@Znullptr</a>
+  SiSTR0
+  <a href="https://x.com/Kameleonre_">@Kameleonre_</a>
+</h1>
+</body>
+</html>

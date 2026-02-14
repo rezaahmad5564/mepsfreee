@@ -1,0 +1,81 @@
+@font-face {
+  font-family: 'PressStart2P';
+  src: url('PressStart2P-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+html {
+  background-image: url('ps4.jpg');
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-color: #535454;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+
+  /* Font utama */
+  font-family: 'PressStart2P', monospace;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1 {
+  text-shadow: white;
+  font-size: 28px;
+  color: #535454;
+  margin: 0.2em 0;
+  letter-spacing: 2px;
+  font-weight: 400;
+  font-family: 'PressStart2P', monospace;
+}
+a {
+  text-decoration: none;
+  color: #f31414;
+  transition: 0.3s;
+  font-family: 'PressStart2P', monospace;
+  font-size: 12px;
+}
+
+a:hover {
+  color: #ff5b5b;
+}
+.btn {
+  background-color: #535454;
+  color: white;
+  width: 230px;
+  height: 48px;
+  text-align: center;
+  font-size: 16px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  transition: 0.4s;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  font-family: 'PressStart2P', monospace;
+  letter-spacing: 1px;
+}
+
+.btn:hover {
+  background-color: white;
+  color: #535454;
+}
+#msgs {
+  font-size: 16px;
+  margin-top: 50px;
+  margin-bottom: 455px;
+  font-family: 'PressStart2P', monospace;
+  letter-spacing: 1px;
+}
+#thanks {
+  font-size: 12px;
+  position: absolute;
+  bottom: 170px; /* ubah angka ini untuk naik/turun */
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'PressStart2P', monospace;
+  letter-spacing: 1px;
+  color: #535454;
+  text-align: center;
+}
